@@ -1,6 +1,6 @@
 window.EMBEDDED_DATA = {
   "source": "auto-sync",
-  "lastUpdate": "2026-12-07T12:36:49.768Z",
+  "lastUpdate": "2026-12-08T19:44:15.567Z",
   "count": 373,
   "data": [
     {
